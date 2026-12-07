@@ -20,9 +20,10 @@ marketing; las decisiones de composición viven en `docs/adr/` y el glosario en
   es oxlint (`.oxlintrc.json`); ver `docs/adr/0004`.
 - Marca: colores sólo desde los tokens de `src/styles.css` (oklch del manual);
   tipografía Archivo / Geist Mono; todo plano — sin gradientes, sombras,
-  bordes redondeados ni animaciones. Doe (isotipo) aparece una vez, vía
-  `src/components/doe.tsx`, siempre en su marco casi cuadrado de 1036 × 989
-  (busto recortado; el cuerpo entero está deprecado).
+  bordes redondeados ni animaciones. Sorbito (isotipo, antes «Doe») aparece
+  una vez, vía `src/components/sorbito.tsx`, siempre en su marco casi
+  cuadrado de 1036 × 989 (busto recortado; el cuerpo entero está deprecado).
+  Sin Gluten: el logotipo es un dibujo, no se escribe con una tipografía.
 - `src/routeTree.gen.ts` y `convex/_generated/` son generados — no editar a
   mano (regenerar con `bun run dev` / `bunx convex dev`).
 

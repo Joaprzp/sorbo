@@ -59,7 +59,7 @@ cafés para ninguno. Sin aviso válido el aporte suma a la meta igual.
 ## Consecuencias
 
 - La pieza `/jujuy` gana un segundo bloque (recompensa) y el de contribuir
-  pasa a una banda Bruma: dos tamaños de titular, el máximo del manual.
+  pasa a una banda Bruma (hoy Rubor, desde el manual v3): dos tamaños de titular, el máximo del manual.
 - Los montos sugeridos pasan a $5.000 · $15.000 · $45.000 · $95.000
   (1, 2, 5 y 10 cafés): con la regla nueva, $10.000 daba lo mismo que $5.000.
 - Las contribuciones ya aprobadas con email tienen recompensa (no hay fecha

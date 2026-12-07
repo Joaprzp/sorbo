@@ -7,7 +7,7 @@ export function Landing() {
     <Pieza
       lado="Salta · AR"
       abajo={<DataBlock />}
-      doe={false}
+      sorbito={false}
     >
       <section className="flex flex-1 flex-col justify-center py-8">
         <h1 className="text-[clamp(2rem,9.5vw,8rem)] font-bold uppercase leading-[0.98]">

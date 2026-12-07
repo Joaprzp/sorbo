@@ -132,7 +132,7 @@ export function Aporte({ token }: { token: string }) {
           Jujuy · AR
         </Link>
       }
-      doe={false}
+      sorbito={false}
     >
       <section className="flex flex-1 flex-col justify-center py-10">
         {token ? (

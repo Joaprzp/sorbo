@@ -1,6 +1,6 @@
 import { useId } from "react";
 
-export function Doe({ className }: { className?: string }) {
+export function Sorbito({ className }: { className?: string }) {
   const clipId = useId();
   return (
     <svg
@@ -9,7 +9,7 @@ export function Doe({ className }: { className?: string }) {
       xmlns="http://www.w3.org/2000/svg"
       className={className}
       role="img"
-      aria-label="Doe"
+      aria-label="Sorbito"
     >
       <defs>
         <clipPath id={clipId}>

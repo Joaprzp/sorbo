@@ -164,7 +164,7 @@ export function Staff() {
     setToken(undefined);
   };
   return (
-    <Pieza lado="Staff" doe={false}>
+    <Pieza lado="Staff" sorbito={false}>
       <section className="py-10">
         <h1 className="text-[clamp(2rem,8vw,6.5rem)] font-bold uppercase leading-[0.98]">Canje.</h1>
         <div className="mt-10">

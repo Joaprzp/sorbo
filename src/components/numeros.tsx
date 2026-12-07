@@ -32,7 +32,7 @@ function Foto({
         width={1920}
         height={1072}
         loading="lazy"
-        className="block aspect-[16/9] w-full bg-bruma object-cover"
+        className="block aspect-[16/9] w-full bg-rubor object-cover"
       />
       <figcaption className="flex items-baseline justify-between gap-6 bg-azul px-[9vw] py-5 font-mono text-[11px] uppercase tracking-[0.16em] text-nieve/70 sm:text-xs">
         <span>{pie}</span>
@@ -84,7 +84,7 @@ export function Numeros() {
           Salta → Jujuy
         </Link>
       }
-      doe={false}
+      sorbito={false}
     >
       <section className="py-10">
         <h1 className="text-[clamp(2rem,8vw,6.5rem)] font-bold uppercase leading-[0.98]">

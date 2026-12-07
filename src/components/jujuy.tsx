@@ -189,7 +189,7 @@ function FormMp({ sugeridos, min }: { sugeridos: number[]; min: number }) {
   return (
     <form onSubmit={onSubmit} className="flex flex-col gap-6">
       <fieldset>
-        <legend className="font-mono text-xs uppercase tracking-[0.16em] text-azul/80">
+        <legend className="font-mono text-xs uppercase tracking-[0.16em] text-azul">
           Mercado Pago
         </legend>
         <div className="mt-4 flex flex-wrap gap-2">
@@ -204,7 +204,7 @@ function FormMp({ sugeridos, min }: { sugeridos: number[]; min: number }) {
               className={`border px-4 py-2 font-mono text-xs uppercase tracking-[0.14em] ${
                 !libre && monto === c
                   ? "border-azul bg-azul text-nieve"
-                  : "border-azul/40 text-azul/80 hover:border-azul"
+                  : "border-azul/40 text-azul hover:border-azul"
               }`}
             >
               {ars(c)}
@@ -231,7 +231,7 @@ function FormMp({ sugeridos, min }: { sugeridos: number[]; min: number }) {
       <div className="max-w-md">
         <label
           htmlFor="email-aporte"
-          className="block font-mono text-xs uppercase tracking-[0.16em] text-azul/80"
+          className="block font-mono text-xs uppercase tracking-[0.16em] text-azul"
         >
           Email · con email, tu aporte vuelve en café
         </label>
@@ -244,7 +244,7 @@ function FormMp({ sugeridos, min }: { sugeridos: number[]; min: number }) {
           onChange={(e) => setEmail(e.target.value)}
           className="mt-2 w-full border-0 border-b border-azul/40 bg-transparent py-2 font-mono text-sm text-azul placeholder:text-azul/40 focus:border-azul focus:outline-none"
         />
-        <p className="mt-2 font-mono text-[11px] uppercase tracking-[0.14em] text-azul/70">
+        <p className="mt-2 font-mono text-[11px] uppercase tracking-[0.14em] text-azul">
           Te mandamos tu código, te avisamos si vuelve y si se cumple la meta.
           Nada de spam.
         </p>
@@ -261,7 +261,7 @@ function FormMp({ sugeridos, min }: { sugeridos: number[]; min: number }) {
         >
           Contribuir
         </button>
-        <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-azul/70">
+        <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-azul">
           Mínimo {ars(min)} · Efectivo suma al acreditarse
         </p>
       </div>
@@ -363,17 +363,17 @@ function BloqueCrypto({
 
   return (
     <section className="flex flex-col gap-5">
-      <p className="font-mono text-xs uppercase tracking-[0.16em] text-azul/80">
+      <p className="font-mono text-xs uppercase tracking-[0.16em] text-azul">
         Cripto
       </p>
-      <p className="font-mono text-[11px] uppercase leading-relaxed tracking-[0.14em] text-azul/80">
+      <p className="font-mono text-[11px] uppercase leading-relaxed tracking-[0.14em] text-azul">
         USDC o USDT · {crypto.chains.join(" · ")} · Mínimo{" "}
         {crypto.minUsdCents / 100} USD
       </p>
       <p className="font-mono text-[11px] uppercase leading-relaxed tracking-[0.14em] text-alerta">
         No hay devolución en cripto.
       </p>
-      <p className="font-mono text-[11px] uppercase leading-relaxed tracking-[0.14em] text-azul/80">
+      <p className="font-mono text-[11px] uppercase leading-relaxed tracking-[0.14em] text-azul">
         Cafés: avisá antes de mandar con tu email y la wallet desde la que mandás · Se cuenta en pesos al MEP del día.
       </p>
       <div className="flex flex-wrap items-start gap-8">
@@ -389,7 +389,7 @@ function BloqueCrypto({
           >
             {display}
           </button>
-          <p className="mt-3 font-mono text-[11px] uppercase tracking-[0.14em] text-azul/70">
+          <p className="mt-3 font-mono text-[11px] uppercase tracking-[0.14em] text-azul">
             {copiado ? "Copiado." : "Tocá para copiar."}
           </p>
         </div>
@@ -409,7 +409,7 @@ function BloqueCrypto({
               className={`border px-3 py-1.5 font-mono text-[11px] uppercase tracking-[0.14em] ${
                 chain === c
                   ? "border-azul bg-azul text-nieve"
-                  : "border-azul/40 text-azul/80 hover:border-azul"
+                  : "border-azul/40 text-azul hover:border-azul"
               }`}
             >
               {c}
@@ -434,7 +434,7 @@ function BloqueCrypto({
           onChange={(e) => setDesde(e.target.value)}
           className="w-full border-0 border-b border-azul/40 bg-transparent py-2 font-mono text-sm text-azul placeholder:text-azul/40 focus:border-azul focus:outline-none"
         />
-        <p className="-mt-2 font-mono text-[11px] uppercase leading-relaxed tracking-[0.14em] text-azul/70">
+        <p className="-mt-2 font-mono text-[11px] uppercase leading-relaxed tracking-[0.14em] text-azul">
           Avisá y mandá dentro de 48 h desde esa wallet: los cafés llegan solos. Sin
           aviso, el aporte suma igual pero sin cafés.
         </p>
@@ -508,7 +508,7 @@ function EsqueletoForm() {
 export function Jujuy() {
   const p = useQuery(api.campaigns.progreso, { slug: "jujuy" });
   return (
-    <Pieza lado="Salta → Jujuy" doe={false}>
+    <Pieza lado="Salta → Jujuy" sorbito={false}>
       <section className="py-10">
         <h1 className="text-[clamp(2rem,8vw,6.5rem)] font-bold uppercase leading-[0.98]">
           El próximo
@@ -534,9 +534,9 @@ export function Jujuy() {
 
       <Recompensa />
 
-      {/* Banda Bruma: cómo aportás, separado de qué recibís. */}
-      <section className="mt-12 bg-bruma px-6 py-10 sm:px-10">
-        <p className="font-mono text-xs uppercase tracking-[0.16em] text-azul/80">Contribuir</p>
+      {/* Banda Rubor: cómo aportás, separado de qué recibís. */}
+      <section className="mt-12 bg-rubor px-6 py-10 sm:px-10">
+        <p className="font-mono text-xs uppercase tracking-[0.16em] text-azul">Contribuir</p>
         <div className="mt-6">
           {p === undefined ? (
             <EsqueletoForm />

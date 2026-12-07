@@ -60,8 +60,8 @@ function Mostrador({
   };
 
   return (
-    <section className="mt-10 bg-bruma px-6 py-8">
-      <p className="font-mono text-xs uppercase tracking-[0.16em] text-azul/80">Canjear</p>
+    <section className="mt-10 bg-rubor px-6 py-8">
+      <p className="font-mono text-xs uppercase tracking-[0.16em] text-azul">Canjear</p>
       {saldo > 0 ? (
         <>
           <div role="group" aria-label="Cantidad" className="mt-4 flex flex-wrap gap-2">
@@ -74,7 +74,7 @@ function Mostrador({
                   setConfirmar(false);
                 }}
                 className={`border px-4 py-2 font-mono text-xs uppercase tracking-[0.14em] ${
-                  cantidad === n ? "border-azul bg-azul text-nieve" : "border-azul/40 text-azul/80 hover:border-azul"
+                  cantidad === n ? "border-azul bg-azul text-nieve" : "border-azul/40 text-azul hover:border-azul"
                 }`}
               >
                 {n}
@@ -90,7 +90,7 @@ function Mostrador({
           </button>
         </>
       ) : (
-        <p className="mt-4 font-mono text-xs uppercase tracking-[0.14em] text-azul/70">Sin saldo.</p>
+        <p className="mt-4 font-mono text-xs uppercase tracking-[0.14em] text-azul">Sin saldo.</p>
       )}
       {error && (
         <p role="alert" className="mt-4 font-mono text-xs uppercase tracking-[0.14em] text-alerta">
@@ -132,7 +132,7 @@ export function Canje({ qrId }: { qrId: string }) {
           Salta → Jujuy
         </Link>
       }
-      doe={false}
+      sorbito={false}
     >
       <section className="py-10">
         {r === undefined ? (

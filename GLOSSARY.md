@@ -1,6 +1,6 @@
 # Sorbo
 
-Landing de sorbolabs.com. Sorbo es un laboratorio de café de especialidad en Salta, Argentina. Este glosario baja al lenguaje del repo lo que el Manual de Marca v2.1 ya decidió; cuando el manual y el código discrepen, manda el manual.
+Landing de sorbolabs.com. Sorbo es un laboratorio de café de especialidad en Salta, Argentina. Este glosario baja al lenguaje del repo lo que el Manual de Marca v3 ya decidió; cuando el manual y el código discrepen, manda el manual.
 
 ## Language
 
@@ -12,8 +12,9 @@ La marca y el local. En el logotipo va en minúscula («sorbo», con bajada «LA
 **Pieza**:
 Cualquier unidad de comunicación de la marca: story, feed, ficha, menú, y — a definir en este repo — la página web. Regla madre: una sola idea por pieza, todo alineado a la izquierda, todo plano.
 
-**Doe**:
-El isotipo. La figura que observa, prueba y ajusta. Su forma canónica es el busto casi cuadrado: el dibujo del v1 recortado por su marco de 1036 × 989, que es parte del isotipo. La figura de cuerpo entero está deprecada. Uno por pieza como máximo, en color plano (blanco o azul), apoyado sobre una línea o alineado al margen izquierdo. No es obligatorio: se usa cuando la pieza necesita calidez. Es el único elemento que puede convivir con Gluten.
+**Sorbito**:
+El isotipo. La figura que observa, prueba y ajusta; también existe tejido a mano como producto del local. Su forma canónica es el busto casi cuadrado: el dibujo del v1 recortado por su marco de 1036 × 989, que es parte del isotipo. La figura de cuerpo entero está deprecada. Uno por pieza como máximo, en un color plano que define el fondo (Azul → blanco, Noche → blanco, Nieve → azul, Rubor → noche), apoyado sobre una línea o alineado al margen izquierdo. No es obligatorio: se usa cuando la pieza necesita calidez.
+_Avoid_: Doe — su nombre hasta el manual v3.
 
 **Banda**:
 Zona de color plano adyacente a una foto, donde vive el texto. La partición foto/banda es el único modo válido de combinar imagen y texto: nunca texto sobre foto.
@@ -29,9 +30,9 @@ Fondo alterno para piezas técnicas (fichas, lotes, LAB-) y color de texto sobre
 **Nieve** `#FBFBFA`:
 Fondo de lectura larga: documentos, menú, todo lo que se lee más de diez segundos.
 
-**Bruma** `#DCE0F2`:
-Superficies y bloques de color dentro de una pieza. Nunca fondo de página de texto, nunca color de texto.
-_Avoid_: Profundo `#03279F` — retirado del sistema en v2.1, sin combinaciones válidas.
+**Rubor** `#EED2E2`:
+Superficies y bloques de color dentro de una pieza: el contrapunto cálido del azul. Nunca fondo de página de texto, nunca color de texto, nunca el único portador de un significado. Blanco sobre Rubor no contrasta.
+_Avoid_: Bruma `#DCE0F2` — reemplazada por Rubor en v3. Profundo `#03279F` — retirado en v2.1. Ninguno tiene combinaciones válidas.
 
 ### Tipografía
 
@@ -41,9 +42,9 @@ Títulos y texto corrido (400–700). Titulares siempre Archivo 700, tracking 0,
 **Geist Mono**:
 Datos y fichas (400–500). Mayúsculas, tracking 0.16em, opacidad 70 %.
 
-**Gluten**:
-Restringida al logotipo y al entorno de Doe. Nunca en texto componible.
-_Avoid_: Objektiv mk1 — retirada del sistema en v2.1.
+**Logotipo**:
+«sorbo» con su bajada es un dibujo: se usa desde los archivos maestros y nunca se escribe con una tipografía.
+_Avoid_: Gluten — fuera del sistema desde v3. Objektiv mk1 — retirada en v2.1.
 
 ### Series
 

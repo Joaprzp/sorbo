@@ -1,16 +1,16 @@
 import type { ReactNode } from "react";
-import { Doe } from "./doe";
+import { Sorbito } from "./sorbito";
 
 export function Pieza({
   lado,
   children,
   abajo,
-  doe = true,
+  sorbito = true,
 }: {
   lado: ReactNode;
   children: ReactNode;
   abajo?: ReactNode;
-  doe?: boolean;
+  sorbito?: boolean;
 }) {
   return (
     <main className="flex min-h-dvh flex-col bg-nieve px-[9vw] pb-[6vh] pt-[8vh] font-sans text-azul">
@@ -22,11 +22,11 @@ export function Pieza({
         <hr className="mt-4 border-0 border-t border-azul/40" />
       </header>
       {children}
-      {doe || abajo ? (
+      {sorbito || abajo ? (
         <footer className="mt-8">
-          {doe ? (
+          {sorbito ? (
             <div className="border-b border-azul/40">
-              <Doe className="-mb-px h-[clamp(90px,13vh,140px)] w-auto text-azul" />
+              <Sorbito className="-mb-px h-[clamp(90px,13vh,140px)] w-auto text-azul" />
             </div>
           ) : null}
           {abajo}

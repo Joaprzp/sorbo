@@ -66,7 +66,7 @@ Las etapas 1–3 son backend y se pueden deployar sin que nadie vea nada; la
 
 - Bloque "Tu aporte vuelve en café." (titular 2) con filas mono: $5.000 ·
   1 café / cada $10.000 más · +1 / tope 10, y la línea de condiciones.
-- Contribuir sobre banda Bruma (MP y cripto adentro).
+- Contribuir sobre banda Bruma, hoy Rubor (MP y cripto adentro).
 - FormMp: línea en vivo "$25.000 · 3 cafés" o "Dejá tu email para recibir
   3 cafés"; label del email "Email · con email, tu aporte vuelve en café".
 - Cripto: línea fija "Se cuenta en pesos al MEP del día · con email, misma
