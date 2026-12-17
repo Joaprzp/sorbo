@@ -22,6 +22,13 @@ const POR_RUTA: Record<string, Meta> = {
     description: `Nueve rubros, precios de octubre 2026. Cada peso de la meta de ${META}, a la vista.`,
     image: OG_JUJUY,
   },
+  "/nido": {
+    url: `${ORIGEN}/nido`,
+    title: "Sorbo para Nido Estudio Creativo — Instagram",
+    description:
+      "Cuestionario inicial de Sorbo. La marca, la identidad visual y las primeras ideas para Instagram.",
+    image: `${ORIGEN}/og.png`,
+  },
 };
 
 export function metaDeRuta(pathname: string): Meta | null {

@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as JujuyRouteImport } from './routes/jujuy'
+import { Route as NidoRouteImport } from './routes/nido'
 import { Route as StaffRouteImport } from './routes/staff'
 import { Route as CanjeIdRouteImport } from './routes/canje.$id'
 import { Route as JujuyAporteRouteImport } from './routes/jujuy_.aporte'
@@ -24,6 +25,11 @@ const IndexRoute = IndexRouteImport.update({
 const JujuyRoute = JujuyRouteImport.update({
   id: '/jujuy',
   path: '/jujuy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NidoRoute = NidoRouteImport.update({
+  id: '/nido',
+  path: '/nido',
   getParentRoute: () => rootRouteImport,
 } as any)
 const StaffRoute = StaffRouteImport.update({
@@ -50,6 +56,7 @@ const JujuyNumerosRoute = JujuyNumerosRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/jujuy': typeof JujuyRoute
+  '/nido': typeof NidoRoute
   '/staff': typeof StaffRoute
   '/canje/$id': typeof CanjeIdRoute
   '/jujuy/aporte': typeof JujuyAporteRoute
@@ -58,6 +65,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/jujuy': typeof JujuyRoute
+  '/nido': typeof NidoRoute
   '/staff': typeof StaffRoute
   '/canje/$id': typeof CanjeIdRoute
   '/jujuy/aporte': typeof JujuyAporteRoute
@@ -67,6 +75,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/jujuy': typeof JujuyRoute
+  '/nido': typeof NidoRoute
   '/staff': typeof StaffRoute
   '/canje/$id': typeof CanjeIdRoute
   '/jujuy_/aporte': typeof JujuyAporteRoute
@@ -77,6 +86,7 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/jujuy'
+    | '/nido'
     | '/staff'
     | '/canje/$id'
     | '/jujuy/aporte'
@@ -85,6 +95,7 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/jujuy'
+    | '/nido'
     | '/staff'
     | '/canje/$id'
     | '/jujuy/aporte'
@@ -93,6 +104,7 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/jujuy'
+    | '/nido'
     | '/staff'
     | '/canje/$id'
     | '/jujuy_/aporte'
@@ -102,6 +114,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   JujuyRoute: typeof JujuyRoute
+  NidoRoute: typeof NidoRoute
   StaffRoute: typeof StaffRoute
   CanjeIdRoute: typeof CanjeIdRoute
   JujuyAporteRoute: typeof JujuyAporteRoute
@@ -122,6 +135,13 @@ declare module '@tanstack/react-router' {
       path: '/jujuy'
       fullPath: '/jujuy'
       preLoaderRoute: typeof JujuyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/nido': {
+      id: '/nido'
+      path: '/nido'
+      fullPath: '/nido'
+      preLoaderRoute: typeof NidoRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/staff': {
@@ -158,6 +178,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   JujuyRoute: JujuyRoute,
+  NidoRoute: NidoRoute,
   StaffRoute: StaffRoute,
   CanjeIdRoute: CanjeIdRoute,
   JujuyAporteRoute: JujuyAporteRoute,

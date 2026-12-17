@@ -16,16 +16,22 @@ export default {
     const qr = respuestaQr(url.pathname, url.origin);
     if (qr) return qr;
     const res = await env.ASSETS.fetch(request);
-    // El QR es al portador: sus URLs y el acceso del staff no se indexan.
-    if (url.pathname.startsWith("/canje/") || url.pathname === "/staff") {
-      const privada = new Response(res.body, res);
-      privada.headers.set("X-Robots-Tag", "noindex, nofollow");
-      return privada;
-    }
     const meta = metaDeRuta(url.pathname);
-    if (meta && res.headers.get("content-type")?.includes("text/html")) {
-      return conMeta(res, meta);
+    const respuesta =
+      meta && res.headers.get("content-type")?.includes("text/html")
+        ? conMeta(res, meta)
+        : res;
+    // El QR es al portador y el cuestionario se comparte por enlace:
+    // sus URLs y el acceso del staff no se indexan.
+    if (
+      url.pathname.startsWith("/canje/") ||
+      url.pathname === "/staff" ||
+      /^\/nido\/*$/.test(url.pathname)
+    ) {
+      const sinIndice = new Response(respuesta.body, respuesta);
+      sinIndice.headers.set("X-Robots-Tag", "noindex, nofollow");
+      return sinIndice;
     }
-    return res;
+    return respuesta;
   },
 } satisfies ExportedHandler<Env>;

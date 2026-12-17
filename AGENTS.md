@@ -11,6 +11,9 @@ marketing; las decisiones de composición viven en `docs/adr/` y el glosario en
   stack, SVG maestro, research. Nunca se commitea ni se copia su contenido al
   tree público sin decisión explícita (ver `docs/adr/0003`).
 - Si hay duda de qué entra al repo público, se consulta antes de actuar.
+- Para decisiones de marca, producto, operación, tecnología o comunicación,
+  consultá `refs/notas/contexto-sorbo.md` si existe en esta copia local.
+  Es contexto privado, no material para publicar ni citar.
 
 ## Convenciones
 
